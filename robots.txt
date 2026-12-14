@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aennamvinaykumar.github.io/sitemap.xml
