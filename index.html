@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f5">
+  <meta name="description" content="Aennam Vinay Kumar — AI/ML engineer, LLM and RAG builder, IEEE student leader, and technical content creator behind The VK Verse.">
+  <meta property="og:title" content="Aennam Vinay Kumar | AI/ML Engineer & Creator">
+  <meta property="og:description" content="Building practical AI systems and making AI easier to understand.">
+  <meta property="og:type" content="website">
+  <title>Aennam Vinay Kumar — AI/ML Engineer & Creator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f7f8f5;--paper:#fff;--ink:#17221d;--muted:#66736c;--line:#e3e8e1;--green:#216b4b;--lime:#c7f36b;--soft:#edf4e9;--dark:#14251d;--radius:22px;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Manrope,system-ui,sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid #8fbe65;outline-offset:4px}
+    .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.mono,.eyebrow,.tag,.meta{font-family:"DM Mono",monospace}.mono{font-size:.78rem;color:var(--green)}
+    .nav{position:sticky;top:0;z-index:20;background:rgba(247,248,245,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.navin{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.06em;font-size:1.1rem}.brand span{color:var(--green)}.links{display:flex;gap:25px;font-size:.84rem;color:var(--muted)}.links a:hover{color:var(--green)}.menu{display:none;border:0;background:none;font-size:1.5rem}
+    .hero{padding:104px 0 88px;display:grid;grid-template-columns:1.4fr .6fr;gap:56px;align-items:center}.eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--green);font-size:.75rem;letter-spacing:.04em;text-transform:uppercase}.pulse{width:8px;height:8px;background:#78ad46;border-radius:50%;box-shadow:0 0 0 5px #e4efd9}
+    h1{font-size:clamp(3rem,7vw,6.3rem);letter-spacing:-.085em;line-height:.99;margin:24px 0 22px;max-width:800px}h1 em{font-style:normal;color:var(--green)}.lead{max-width:670px;color:var(--muted);font-size:1.08rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:999px;padding:12px 19px;font-size:.85rem;font-weight:800;background:var(--paper);transition:.2s}.btn.primary{background:var(--dark);border-color:var(--dark);color:white}.btn:hover{transform:translateY(-2px)}
+    .hero-side{background:var(--dark);color:#fff;border-radius:28px;padding:27px;position:relative;overflow:hidden;min-height:290px;display:flex;flex-direction:column;justify-content:space-between}.hero-side:after{content:"";position:absolute;width:240px;height:240px;border:1px solid #52685b;border-radius:50%;right:-115px;top:-100px;box-shadow:0 0 0 28px #ffffff08,0 0 0 58px #ffffff06}.initials{font-size:4rem;font-weight:800;letter-spacing:-.1em;color:var(--lime);line-height:1}.hero-side h2{font-size:1.2rem;margin:24px 0 3px}.hero-side p{font-size:.84rem;color:#c4d0c8;margin:0}.hero-side .mono{color:var(--lime)}
+    section{padding:72px 0}.section-top{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:28px}.eyebrow2{font: .75rem "DM Mono",monospace;color:var(--green);text-transform:uppercase;letter-spacing:.12em}.section-title{font-size:clamp(2rem,4vw,3.25rem);letter-spacing:-.07em;line-height:1.08;margin:8px 0 0}.section-intro{max-width:470px;color:var(--muted);font-size:.92rem;margin:0}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.panel,.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px}.panel p{margin:0 0 14px;color:var(--muted)}.panel p:last-child{margin-bottom:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:11px}.fact{background:var(--soft);border-radius:15px;padding:17px}.fact strong{display:block;font-size:1.3rem;letter-spacing:-.05em}.fact span{font-size:.77rem;color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 16px 40px #1c34200d}.card-head{display:flex;justify-content:space-between;gap:12px;align-items:center}.icon{width:43px;height:43px;border-radius:13px;background:var(--soft);display:grid;place-items:center;font-size:1.15rem}.tag{font-size:.68rem;color:var(--green);background:var(--soft);padding:5px 9px;border-radius:99px}.card h3{font-size:1.18rem;letter-spacing:-.04em;margin:17px 0 7px}.card p{font-size:.88rem;color:var(--muted);margin:0}.stack{font: .72rem "DM Mono",monospace;color:#738078;margin-top:15px}.card-link{display:inline-block;margin-top:17px;color:var(--green);font-weight:800;font-size:.83rem}
+    .creator{background:var(--dark);border-radius:28px;color:#fff;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:32px}.creator .eyebrow2{color:var(--lime)}.creator h2{font-size:clamp(2.3rem,4vw,3.8rem);letter-spacing:-.08em;line-height:1.02;margin:12px 0 16px}.creator p{color:#c4d0c8;font-size:.92rem}.creator .btn{margin-top:15px;background:var(--lime);border-color:var(--lime);color:var(--dark)}.topics{display:grid;gap:10px;align-content:center}.topic{border:1px solid #405348;border-radius:15px;padding:15px 17px;background:#ffffff08}.topic b{display:block;font-size:.9rem}.topic span{font-size:.77rem;color:#b8c8bd}
+    .timeline{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:8px 26px}.role{display:grid;grid-template-columns:190px 1fr;gap:22px;padding:21px 0;border-bottom:1px solid var(--line)}.role:last-child{border:0}.role time{font: .73rem "DM Mono",monospace;color:var(--green);padding-top:4px}.role h3{margin:0 0 4px;font-size:1rem}.role p{margin:0;color:var(--muted);font-size:.84rem}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.skill{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px}.skill b{display:block;margin-bottom:6px}.skill span{font-size:.8rem;color:var(--muted)}
+    .education{display:grid;grid-template-columns:1fr 1fr;gap:15px}.edu{padding:22px;background:var(--paper);border:1px solid var(--line);border-radius:18px}.edu h3{margin:7px 0 4px;font-size:1rem}.edu p{margin:0;color:var(--muted);font-size:.83rem}
+    .contact{background:#e9f1e5;border:1px solid #dce8d7;border-radius:26px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:25px}.contact h2{font-size:clamp(1.9rem,4vw,3rem);letter-spacing:-.07em;line-height:1.08;margin:0 0 8px}.contact p{margin:0;color:var(--muted);font-size:.9rem}footer{padding:30px 0 42px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:var(--muted);font-size:.77rem}
+    @media(max-width:820px){.hero{grid-template-columns:1fr;padding:72px 0;gap:28px}.hero-side{max-width:520px;min-height:230px}.section-top{display:block}.section-intro{margin-top:12px}.creator{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:620px){.links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--bg);padding:18px 24px;border-bottom:1px solid var(--line);flex-direction:column}.links.open{display:flex}.menu{display:block}.cards,.about-grid,.education{grid-template-columns:1fr}.role{grid-template-columns:1fr;gap:5px}.skills{grid-template-columns:1fr 1fr}.contact{display:block}.contact .btn{margin-top:20px}.wrap{width:min(var(--max),calc(100% - 30px))}}
+  </style>
+</head>
+<body>
+  <header class="nav"><div class="wrap navin">
+    <a class="brand" href="#home">AVK<span>.</span></a>
+    <button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="links" aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#creator">The VK Verse</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  </div></header>
+  <main>
+    <div class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow"><span class="pulse"></span> AI/ML engineering · building in public</div>
+        <h1>Building useful AI.<br><em>Explaining it simply.</em></h1>
+        <p class="lead">I'm Aennam Vinay Kumar — an aspiring AI/ML engineer exploring machine learning, LLM applications, RAG, and automation. I also create technical content through The VK Verse to make complex AI concepts easier to understand.</p>
+        <div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn" href="https://www.linkedin.com/in/aennamvinaykumar" target="_blank" rel="noreferrer">LinkedIn ↗</a><a class="btn" href="https://github.com/aennamvinaykumar" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+      </div>
+      <aside class="hero-side"><div><div class="mono">ENGINEER / EDUCATOR / BUILDER</div><div class="initials">AVK</div></div><div><h2>Aennam Vinay Kumar</h2><p>Computer Engineering · Data Science<br>Vaagdevi Engineering College · Class of 2027</p></div></aside>
+    </div>
+
+    <section id="about"><div class="wrap">
+      <div class="section-top"><div><div class="eyebrow2">01 / About</div><h2 class="section-title">Curious by nature.<br>Practical by approach.</h2></div><p class="section-intro">I like turning concepts into working systems — and turning what I learn into explanations that help other people get started.</p></div>
+      <div class="about-grid">
+        <div class="panel"><p>My work sits at the intersection of applied machine learning, AI application engineering, and technical education. I have explored computer vision, data analytics, classification, LLM-powered workflows, and retrieval-based applications through hands-on projects.</p><p>Outside the code, I serve in IEEE student leadership and build The VK Verse, a technical content brand focused on making AI and machine learning approachable.</p><p>I'm interested in opportunities where I can keep building, learn from strong engineering teams, and contribute to useful products.</p></div>
+        <div class="panel"><div class="facts"><div class="fact"><strong>2027</strong><span>Expected B.Tech graduation</span></div><div class="fact"><strong>100+</strong><span>Learners reached through technical education, as stated on LinkedIn</span></div><div class="fact"><strong>IEEE</strong><span>Student branch leadership</span></div><div class="fact"><strong>AI × Content</strong><span>Building and explaining technology</span></div></div></div>
+      </div>
+    </div></section>
+
+    <section id="projects"><div class="wrap">
+      <div class="section-top"><div><div class="eyebrow2">02 / Selected work</div><h2 class="section-title">Projects with a purpose.</h2></div><p class="section-intro">A selection of projects across AI applications, machine learning, data workflows, and Python development. Open the repositories for implementation details.</p></div>
+      <div class="cards">
+        <article class="card"><div class="card-head"><div class="icon">◈</div><span class="tag">AI application / Capstone</span></div><h3>Tata Play Retention & Support Copilot</h3><p>An end-to-end capstone using synthetic subscriber data to explore data quality, churn prediction, customer segmentation, revenue-at-risk analysis, ticket classification, and retrieval-based policy assistance.</p><div class="stack">PYTHON · PANDAS · SQL · SQLITE · SCIKIT-LEARN · CHROMADB · LLM</div><a class="card-link" href="https://github.com/aennamvinaykumar/tataplay-retention-support-copilot" target="_blank" rel="noreferrer">View repository ↗</a></article>
+        <article class="card"><div class="card-head"><div class="icon">⌁</div><span class="tag">Hackathon project</span></div><h3>SecureApplyAI</h3><p>A job and internship safety concept combining URL and website signals, risk scoring, opportunity analysis, and a resume intelligence module.</p><div class="stack">PYTHON · STREAMLIT · WEB ANALYSIS · RESUME MATCHING</div><a class="card-link" href="https://github.com/aennamvinaykumar/vec26dshackathon" target="_blank" rel="noreferrer">View repository ↗</a></article>
+        <article class="card"><div class="card-head"><div class="icon">⌕</div><span class="tag">Python / Search</span></div><h3>FAQ Knowledge Base</h3><p>A lightweight FAQ discovery and browsing app with keyword-based ranking, category filters, relevance scores, and a separate optional OpenRouter client.</p><div class="stack">PYTHON · STREAMLIT · SEARCH · OPENROUTER</div><a class="card-link" href="https://github.com/aennamvinaykumar/faq-knowledge-base" target="_blank" rel="noreferrer">View repository ↗</a></article>
+        <article class="card"><div class="card-head"><div class="icon">▧</div><span class="tag">Computer vision / ML</span></div><h3>Chilli Pepper Image Classification</h3><p>Classifies five chilli categories using texture and statistical features, including GLCM, with experiments across classical machine learning models.</p><div class="stack">PYTHON · OPENCV · GLCM · SCIKIT-LEARN · XGBOOST</div><a class="card-link" href="https://github.com/aennamvinaykumar/IOMP" target="_blank" rel="noreferrer">View repository ↗</a></article>
+        <article class="card"><div class="card-head"><div class="icon">▤</div><span class="tag">Python automation</span></div><h3>Attendance Tracker</h3><p>A Python-based attendance management pipeline with record handling, threshold calculations, defaulter identification, and report generation.</p><div class="stack">PYTHON · PANDAS · SQLITE · CSV · MATPLOTLIB</div><a class="card-link" href="https://github.com/aennamvinaykumar/attendance-tracker-python" target="_blank" rel="noreferrer">View repository ↗</a></article>
+      </div>
+    </div></section>
+
+    <section id="creator"><div class="wrap">
+      <div class="creator">
+        <div><div class="eyebrow2">03 / Technical content</div><h2>The VK Verse<span style="color:var(--lime)">.</span></h2><p>I create short-form educational content that breaks down AI and machine learning concepts into clear, beginner-friendly explanations. The goal is simple: make technical ideas easier to understand, remember, and explore.</p><p>Topics include Transformers, Attention, Self-Attention, Tokens, Embeddings, and the ideas behind modern AI systems.</p><a class="btn" href="https://www.instagram.com/vkverses1/" target="_blank" rel="noreferrer">Explore The VK Verse on Instagram ↗</a></div>
+        <div class="topics"><div class="topic"><b>AI & ML concepts</b><span>Clear explanations of foundational ideas</span></div><div class="topic"><b>LLMs & Transformers</b><span>Tokens, embeddings, attention, and architecture</span></div><div class="topic"><b>Short-form storytelling</b><span>Hooks, analogies, scripts, and educational structure</span></div><div class="topic"><b>Learning in public</b><span>Sharing builds, experiments, and lessons</span></div></div>
+      </div>
+    </div></section>
+
+    <section id="experience"><div class="wrap">
+      <div class="section-top"><div><div class="eyebrow2">04 / Experience & leadership</div><h2 class="section-title">Building beyond the screen.</h2></div><p class="section-intro">Engineering experience, student leadership, community participation, and technology outreach.</p></div>
+      <div class="timeline">
+        <div class="role"><time>MAR 2026 — PRESENT</time><div><h3>Main Executive Committee Chair · IEEE Student Branch</h3><p>Leading student-branch activities and initiatives. LinkedIn profile describes the branch as having 100+ members.</p></div></div>
+        <div class="role"><time>FEB 2026 — APR 2026</time><div><h3>Machine Learning Engineer · SAK Informatics</h3><p>Machine learning engineering experience, as listed on LinkedIn. Project-specific responsibilities can be added when verified.</p></div></div>
+        <div class="role"><time>SEP 2023 — FEB 2026</time><div><h3>Vice Chairperson, Main Executive Committee · IEEE</h3><p>Student leadership experience supporting IEEE branch activities.</p></div></div>
+        <div class="role"><time>AUG 2025 — JAN 2026</time><div><h3>AISYWLC 2025 Ambassador · IEEE Gujarat Section</h3><p>Ambassador role supporting IEEE student and young-professional engagement.</p></div></div>
+        <div class="role"><time>AUG 2025 — OCT 2025</time><div><h3>IEEE Day 2025 Ambassador</h3><p>Participated as an IEEE Day ambassador.</p></div></div>
+        <div class="role"><time>NOV 2026</time><div><h3>Volunteer · n8n Community Hyderabad</h3><p>Community volunteering and participation in the local automation ecosystem.</p></div></div>
+      </div>
+    </div></section>
+
+    <section id="skills"><div class="wrap">
+      <div class="section-top"><div><div class="eyebrow2">05 / Toolkit</div><h2 class="section-title">Tools I work with.</h2></div><p class="section-intro">A practical, evolving toolkit. This is a snapshot of technologies explored across projects and learning.</p></div>
+      <div class="skills">
+        <div class="skill"><b>Programming & data</b><span>Python, SQL, Pandas, NumPy, Matplotlib</span></div>
+        <div class="skill"><b>Machine learning</b><span>Scikit-learn, classification, clustering, XGBoost</span></div>
+        <div class="skill"><b>LLM applications</b><span>LLMs, prompt engineering, LangChain, RAG fundamentals</span></div>
+        <div class="skill"><b>AI automation</b><span>n8n, API integration, workflow automation</span></div>
+        <div class="skill"><b>Computer vision</b><span>OpenCV, image processing, GLCM features</span></div>
+        <div class="skill"><b>Developer tools</b><span>Git, GitHub, Jupyter, Google Colab, SQLite</span></div>
+      </div>
+    </div></section>
+
+    <section id="education"><div class="wrap">
+      <div class="section-top"><div><div class="eyebrow2">06 / Education</div><h2 class="section-title">Learning, continuously.</h2></div></div>
+      <div class="education">
+        <article class="edu"><div class="mono">2023 — 2027</div><h3>Bachelor of Technology · Computer Engineering (Data Science)</h3><p>Vaagdevi Engineering College</p></article>
+        <article class="edu"><div class="mono">JUL — NOV 2026</div><h3>Certificate Program · Artificial Intelligence & Machine Learning</h3><p>Indian Institute of Technology, Patna</p></article>
+      </div>
+      <div class="panel" style="margin-top:15px"><b>Certifications listed on LinkedIn</b><p style="margin:8px 0 0">Introduction to Responsible AI · Introduction to AI · Introduction to Large Language Models · Computer Vision and Image Processing with AI/ML · App Building with AppSheet</p></div>
+    </div></section>
+
+    <section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow2">07 / Contact</div><h2>Have a useful problem<br>to build around?</h2><p>I'm open to thoughtful collaborations, engineering opportunities, and conversations about AI.</p></div><div class="actions"><a class="btn primary" href="mailto:aennamvinaykumar@gmail.com">Email me ↗</a><a class="btn" href="https://www.linkedin.com/in/aennamvinaykumar" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div></div></section>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> Aennam Vinay Kumar</span><span>Built with curiosity, code, and consistency.</span></footer>
+  <script>
+    const menu=document.querySelector('.menu'),links=document.querySelector('.links');
+    menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+    links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
