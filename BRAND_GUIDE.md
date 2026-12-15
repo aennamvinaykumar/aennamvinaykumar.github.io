@@ -1,71 +1,149 @@
-# The VK Verse — Visual Brand Guide
+# AVK × The VK Verse — Visual Brand System
 
-This is the shared visual system for the AVK portfolio and The VK Verse content across Instagram, YouTube, reels, shorts, carousels and long-form video.
+This is the fixed visual system for Aennam Vinay Kumar and The VK Verse. Use it for Instagram Reels, Instagram carousels, YouTube Shorts, long-form YouTube videos, thumbnails, title cards, diagrams, captions and future editing prompts.
 
-## Core palette
+## The only four brand colors
 
-| Color | Hex | Role |
+| Color | Hex | Use |
 |---|---|---|
-| White | `#FFFFFF` | Main background and clean space |
-| Ink black | `#111111` | Headlines, body text and dark panels |
-| Muted lime | `#A7C957` | Signature accent, primary buttons, underlines and key callouts |
-| Royal blue | `#2563EB` | Links, references, category labels and secondary details |
+| White | `#FFFFFF` | Main canvas, negative space and light title cards |
+| Black | `#111111` | Headlines, body text, structure and dark title cards |
+| Muted lime | `#A7C957` | Signature emphasis, key words, underline, progress marker and primary CTA |
+| Royal blue | `#2563EB` | Topic labels, section tags, citations, references and secondary information |
 
-Keep white and black dominant. Green is the signature accent; blue is the supporting accent. Do not introduce extra brand colors for individual series.
+Do not introduce a fifth brand color. Do not substitute brighter parrot green, neon green, cyan, purple, orange or other colors. Natural colors already present in real video footage may remain; the four-color restriction applies to added brand graphics, typography, overlays, title cards, charts and templates.
 
-## Color rules
+## Color roles and contrast
 
-- Use black text on white and on muted-lime backgrounds.
-- Use white text on black and on royal-blue backgrounds.
-- Use royal blue for links and short metadata labels on white.
-- Use muted lime for buttons, short highlights, progress markers and underlines.
-- Do not use muted lime for small text on white; contrast is too weak.
-- Do not put royal-blue text on muted-lime backgrounds.
-- Avoid gradients, neon glows, rainbow accents and decorative color changes between sections.
+- Black on white: default typography.
+- White on black: reverse typography and dark title cards.
+- Black on muted lime: buttons, highlight blocks and short emphasized words.
+- White on royal blue: small topic labels or category tags.
+- Royal blue on white: links, references and small metadata.
+- Muted lime on white: use for short lines, markers, fills or large highlights—not small text.
+- Never use royal-blue text on muted-lime blocks.
+- Do not use muted lime as small body text on white.
+- Use black or white text for subtitles according to the background, with a subtle black or white caption backing when needed.
 
-## Headline emphasis
+White and black should dominate. Muted lime is the signature accent; royal blue is secondary. Use the two accents with restraint.
 
-Use muted sage (`#5F7057`) for a short emphasized phrase in large headlines only. It is a subdued text tint derived from the green family, not a new accent for buttons or backgrounds. Keep paragraph text black or dark grey.
+## 1. Instagram Reels — vertical 9:16
 
-## Typography and layout
+**Visual recipe:** White or black base cards, black/white bold type, one muted-lime hook emphasis, and a small royal-blue topic tag.
 
-- Use bold, confident headings with clear hierarchy.
-- Keep body copy readable and conversational.
-- Prefer editorial layouts: generous spacing, a strong grid, aligned edges and one clear focal point.
-- Use short headings. Avoid generic phrases, inflated claims and unnecessary buzzwords.
-- Keep icons simple and consistent. Do not mix emoji styles with unrelated icon packs.
+- Opening hook: one short, large headline; highlight only one key word or phrase in muted lime.
+- Topic label: royal-blue tag such as `AI BASICS`, `LLMs` or `PYTHON`.
+- Captions: high-contrast white-on-black or black-on-white. Highlight only the essential spoken keyword in muted lime.
+- Handle: keep `@Vkverses1` in a consistent, unobtrusive safe-area position.
+- Motion: deliberate cuts, purposeful punch-ins, simple tracking and restrained kinetic typography.
+- Avoid: full-screen neon fills, green paragraph text, random glows, excessive bounce effects and generic AI-looking transitions.
 
-## Reels and YouTube Shorts
+**Example layout:**
 
-- Use a repeatable cover: bold black headline, one muted-lime highlight or underline, and a small blue topic label.
-- Keep the first hook short and readable on a phone.
-- Use black or white subtitles depending on the footage; preserve strong contrast with a solid or subtle opaque caption background.
-- Keep the VK Verse name or handle in the same safe-area position on every video.
-- Use blue only for the topic/category label or occasional source reference. Green remains the primary accent.
-- Prefer clean cuts, intentional zooms, readable kinetic typography and restrained transitions. Avoid effects that compete with the explanation.
+```text
+[WHITE BACKGROUND]
+AI IS NOT
+[ MUTED-LIME HIGHLIGHT: MAGIC ]
+[BLUE TAG: AI BASICS]
 
-## Instagram carousels
+@Vkverses1
+```
 
-- Slide 1: one strong hook, large black type, a single green emphasis and a small blue series/topic label.
-- Middle slides: one idea per slide, consistent margins, short text blocks and a clear visual hierarchy.
-- Final slide: concise takeaway and a consistent follow/comment/share prompt.
-- Use green for emphasis and blue for citations, links or section markers—not for entire paragraphs.
-- Keep slide numbers, handle placement and heading scale consistent.
+## 2. Instagram Carousels — portrait 4:5
 
-## Long-form video and thumbnails
+**Visual recipe:** Mostly white slides with black typography, muted-lime emphasis and royal-blue topic/source labels. Use a black slide occasionally for a deliberate chapter break—not on every slide.
 
-- Use black/white as the base, with one green focal phrase.
-- Use blue for a small category cue or series marker only.
-- Limit thumbnail text to the minimum needed to communicate the topic.
-- Carry the same typography, spacing and handle placement into title cards, chapter cards and end screens.
+- Cover: strong hook in bold black; one short phrase highlighted in muted lime; small blue series label.
+- Teaching slides: one idea per slide, concise copy, consistent margins and strong headline/body hierarchy.
+- Diagrams: black labels and arrows; muted-lime for the main concept or output; royal blue for a secondary concept, input, citation or reference.
+- Examples: use black/white comparison panels; use muted lime to mark the stronger or recommended example. Use blue for the category label, not as a second highlight everywhere.
+- Final slide: black or white base, clear takeaway, muted-lime CTA and small blue handle/series label.
+- Keep slide numbers, handle placement, typography and spacing consistent.
 
-## Portfolio usage
+**Example slide system:**
 
-- White is the site canvas; black is the main text color.
-- Green is reserved for primary actions and important emphasis.
-- Blue is reserved for links and secondary information.
-- Keep project cards and sections restrained; use spacing and typography—not extra colors—to create contrast.
+```text
+SLIDE 1 — WHITE
+[BLUE: TRANSFORMERS 01]
+Why does attention matter?
+[MUTED LIME: THE KEY IDEA]
 
-## Consistency check
+SLIDE 2 — WHITE
+[BLACK HEADING]
+One concept. One explanation.
+[BLACK BODY TEXT]
+[GREEN KEY TERM] [BLUE SOURCE LABEL]
 
-Before publishing, check that the content uses only the four core colors, text remains readable on mobile, the hook is immediately clear, and decorative effects do not distract from the teaching.
+FINAL — BLACK
+[WHITE TAKEAWAY]
+[MUTED LIME: SAVE THIS POST]
+```
+
+## 3. YouTube Shorts — vertical 9:16
+
+Use the same template system as Reels so one edit can be adapted across both platforms without creating a second visual identity.
+
+- First frame: high-contrast hook; black/white typography, one lime emphasis and one blue topic tag.
+- Subtitles: consistent placement and size; white on a restrained dark backing or black on a light backing.
+- Key terms: muted-lime highlight only when the word is central to the explanation.
+- Chapters or recurring series: royal-blue label.
+- End frame: short CTA, `@Vkverses1`, and one muted-lime action cue.
+- Preserve safe areas so platform controls do not cover text.
+
+**Example layout:**
+
+```text
+[BLACK FRAME]
+[WHITE] SELF-ATTENTION
+[MUTED LIME] IN 40 SECONDS
+[BLUE TAG] TRANSFORMERS
+
+Subtitles: white on black backing
+Key term: muted-lime highlight
+```
+
+## 4. Long-form YouTube — 16:9
+
+**Visual recipe:** Editorial black-and-white foundation with muted-lime emphasis and royal-blue information labels. Give the viewer visual rest; do not animate every element.
+
+- Thumbnail: one clear subject, short black/white headline, one lime focal phrase and a small blue series/category tag.
+- Opening title card: black or white background, bold headline, minimal motion and a short lime underline or highlight.
+- Lower thirds: black text on white, or white text on black; a small blue role/topic label and a muted-lime marker.
+- Diagrams and slides: white canvas, black labels/arrows, muted-lime for the main concept, blue for a supporting concept or source.
+- Chapter cards: reuse the same typography and alignment; alternate black and white only when it improves pacing.
+- End screen: restrained, clean, consistent with the intro and portfolio.
+
+**Example layout:**
+
+```text
+[WHITE CANVAS]
+[BLUE TAG: MACHINE LEARNING]
+How does a model learn?
+[BLACK EXPLANATION]
+[MUTED-LIME: ONE KEY TAKEAWAY]
+
+Diagram:
+Black = structure and labels
+Muted lime = primary concept
+Royal blue = supporting concept
+```
+
+## 5. Universal editing-prompt instruction
+
+Append this instruction to every future prompt for editing the user's Reels, Shorts, carousels, thumbnails or long-form videos:
+
+> Follow the AVK × The VK Verse brand system. Use ONLY these four brand colors for added design elements: white `#FFFFFF`, black `#111111`, muted lime `#A7C957`, and royal blue `#2563EB`. Do not introduce extra accent colors, gradients, neon glows or rainbow effects. Preserve the natural color of the original footage; apply the brand palette to typography, subtitles, overlays, labels, diagrams, transitions, title cards and graphic elements. Use bold, creative editorial typography, clean alignment, intentional spacing, purposeful cuts and restrained motion. Make the result feel art-directed and edited by a skilled human video editor—not like a generic AI template. Green is for key emphasis and primary CTAs; blue is for topic labels, references and secondary information. Prioritize readability on mobile and keep all text inside platform safe areas. Do not add decorative effects that compete with the explanation.
+
+## 6. Consistency checklist
+
+Before exporting any asset:
+
+- Only the four brand colors appear in added graphics.
+- Natural footage colors are preserved.
+- One clear focal point per frame or slide.
+- Headlines are bold, readable and specific.
+- Body text and subtitles have strong contrast.
+- Lime is used sparingly; blue remains secondary.
+- Reels and Shorts feel like the same series.
+- Carousels, thumbnails and long videos share the same type hierarchy and spacing.
+- No generic AI template effects, unnecessary glow, stock-looking decoration or random transitions.
