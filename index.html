@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{--bg:#f7f8f5;--paper:#fff;--ink:#17221d;--muted:#66736c;--line:#e3e8e1;--green:#216b4b;--lime:#c7f36b;--soft:#edf4e9;--dark:#14251d;--radius:22px;--max:1120px}
+    :root{--bg:#fff;--paper:#fff;--ink:#111;--muted:rgba(17,17,17,.72);--line:rgba(17,17,17,.13);--green:#A7C957;--lime:#A7C957;--blue:#2563EB;--soft:rgba(167,201,87,.14);--dark:#111;--radius:22px;--max:1120px}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Manrope,system-ui,sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid #8fbe65;outline-offset:4px}
     .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.mono,.eyebrow,.tag,.meta{font-family:"DM Mono",monospace}.mono{font-size:.78rem;color:var(--green)}
     .nav{position:sticky;top:0;z-index:20;background:rgba(247,248,245,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.navin{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.06em;font-size:1.1rem}.brand span{color:var(--green)}.links{display:flex;gap:25px;font-size:.84rem;color:var(--muted)}.links a:hover{color:var(--green)}.menu{display:none;border:0;background:none;font-size:1.5rem}
@@ -41,49 +41,47 @@
     @media(max-width:820px){.hero{grid-template-columns:1fr;padding:72px 0;gap:28px}.profile-card{justify-self:center;width:min(100%,360px)}.section-top{display:block}.section-intro{margin-top:12px}.creator{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:620px){.links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--bg);padding:18px 24px;border-bottom:1px solid var(--line);flex-direction:column}.links.open{display:flex}.menu{display:block}.cards,.about-grid,.education{grid-template-columns:1fr}.role{grid-template-columns:1fr;gap:5px}.skills{grid-template-columns:1fr 1fr}.contact{display:block}.contact .btn{margin-top:20px}.wrap{width:min(var(--max),calc(100% - 30px))}}
 
-    /* AVK four-color identity: white, black, parrot green, and blue */
-    :root{--bg:#FFFFFF;--paper:#FFFFFF;--ink:#111111;--muted:rgba(17,17,17,.72);--line:rgba(17,17,17,.13);--green:#7ED957;--lime:#7ED957;--blue:#2563EB;--soft:rgba(126,217,87,.14);--dark:#111111}
-    body{background:#FFFFFF;color:#111111;font-weight:500}
-    a:focus-visible,button:focus-visible{outline-color:#2563EB}
-    .mono,.eyebrow2{color:#2563EB}
-    .nav{background:rgba(255,255,255,.94)}
-    .links{color:#111111;font-weight:700}
-    .links a{color:#2563EB}
-    .links a:hover{color:#111111}
-    .pulse{background:#7ED957;box-shadow:0 0 0 5px rgba(126,217,87,.18)}
-    .eyebrow{color:#2563EB;font-weight:700}
-    h1,h2,.section-title,.card h3,.role h3,.skill b,.edu h3{color:#111111;font-weight:800}
-    h1 em{color:#7ED957}
-    .lead{color:rgba(17,17,17,.82);font-weight:600}
-    .btn{font-weight:800;color:#111111}
-    .btn.primary{background:#7ED957;border-color:#7ED957;color:#111111}
-    .btn:not(.primary):hover{border-color:#2563EB;color:#2563EB}
-    .profile-card{background:#FFFFFF;border-color:rgba(17,17,17,.13)}
-    .profile-caption{background:rgba(17,17,17,.92);color:#FFFFFF}
+    /* AVK visual identity — white, ink, muted lime and royal blue */
+    :root{--bg:#fff;--paper:#fff;--ink:#111;--muted:rgba(17,17,17,.72);--line:rgba(17,17,17,.13);--green:#A7C957;--lime:#A7C957;--blue:#2563EB;--soft:rgba(167,201,87,.14);--dark:#111}
+    body{background:var(--bg);color:var(--ink);font-weight:500}
+    .nav{background:rgba(255,255,255,.96);border-bottom-color:var(--line)}
+    .brand span{display:inline-block;color:var(--ink);background:var(--green);padding:0 .12em;border-radius:4px}
+    .links{color:var(--ink);font-weight:700}
+    .links a{color:var(--blue)}
+    .links a:hover{color:var(--ink)}
+    .eyebrow,.eyebrow2,.mono{color:var(--blue);font-weight:700}
+    .pulse{background:var(--green);box-shadow:0 0 0 5px rgba(167,201,87,.2)}
+    h1,h2,.section-title,.card h3,.role h3,.skill b,.edu h3{color:var(--ink);font-weight:800}
+    h1 em{color:var(--ink);text-decoration:underline;text-decoration-color:var(--green);text-decoration-thickness:.12em;text-underline-offset:.1em}
+    .lead,.section-intro,.panel p,.card p,.role p,.contact p{color:rgba(17,17,17,.76);font-weight:500}
+    .btn{font-weight:800;color:var(--ink);background:#fff;border-color:var(--line)}
+    .btn.primary{background:var(--green);border-color:var(--green);color:var(--ink)}
+    .btn:not(.primary):hover{border-color:var(--blue);color:var(--blue)}
+    .profile-card{background:#fff;border-color:var(--line);box-shadow:0 20px 54px rgba(17,17,17,.09)}
+    .profile-caption{background:rgba(17,17,17,.94);color:#fff}
     .profile-caption span{color:rgba(255,255,255,.82)}
-    .section-intro,.panel p,.card p,.role p,.contact p{color:rgba(17,17,17,.76);font-weight:500}
-    .fact,.icon{background:rgba(126,217,87,.14)}
-    .fact strong{color:#111111;font-weight:800}
+    .fact,.icon{background:var(--soft)}
+    .fact strong{color:var(--ink);font-weight:800}
     .fact span{color:rgba(17,17,17,.72)}
-    .tag{color:#2563EB;background:rgba(37,99,235,.08);font-weight:500}
-    .card-link{color:#2563EB;font-weight:800}
-    .card-link:hover{color:#111111}
+    .tag{color:var(--ink);background:var(--soft);font-weight:700}
+    .card-link{color:var(--blue);font-weight:800}
+    .card-link:hover{color:var(--ink)}
     .stack{color:rgba(17,17,17,.66)}
-    .creator{background:#FFFFFF;color:#111111;border:1px solid rgba(17,17,17,.13);box-shadow:0 18px 44px rgba(17,17,17,.05)}
-    .creator .eyebrow2{color:#2563EB}
-    .creator h2{color:#111111;font-weight:800}
-    .creator h2 span{color:#7ED957!important}
-    .creator p{color:rgba(17,17,17,.76);font-weight:500}
-    .creator .btn{background:#7ED957;border-color:#7ED957;color:#111111}
-    .topic{border-color:rgba(17,17,17,.13);background:#FFFFFF}
-    .topic b{color:#111111;font-weight:800}
-    .topic span{color:rgba(17,17,17,.7)}
-    .role time{color:#2563EB;font-weight:500}
-    .contact{background:rgba(126,217,87,.14);border-color:rgba(126,217,87,.45)}
-    .contact h2{color:#111111;font-weight:800}
+    .creator{background:var(--ink);color:#fff;border:1px solid var(--ink);box-shadow:0 18px 44px rgba(17,17,17,.1)}
+    .creator .eyebrow2{color:var(--green)}
+    .creator h2{color:#fff;font-weight:800}
+    .creator h2 span{color:var(--green)!important}
+    .creator p{color:rgba(255,255,255,.78);font-weight:500}
+    .creator .btn{background:var(--green);border-color:var(--green);color:var(--ink)}
+    .topic{border-color:rgba(255,255,255,.2);background:rgba(255,255,255,.04)}
+    .topic b{color:#fff;font-weight:800}
+    .topic span{color:rgba(255,255,255,.72)}
+    .role time{color:var(--blue);font-weight:700}
+    .contact{background:#fff;border:1px solid rgba(167,201,87,.8)}
+    .contact h2{color:var(--ink);font-weight:800}
     footer{color:rgba(17,17,17,.68)}
-    @media(max-width:620px){.links{background:#FFFFFF}}
-
+    a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+    @media(max-width:620px){.links{background:#fff}}
   </style>
 </head>
 <body>
@@ -96,15 +94,15 @@
     <div class="wrap hero" id="home">
       <div>
         <div class="eyebrow"><span class="pulse"></span> AI/ML ENGINEERING · THE VK VERSE</div>
-        <h1>I build with AI.<br><em>I share what I learn.</em></h1>
-        <p class="lead">I'm Vinay, a Computer Engineering (Data Science) student who learns by building. I work on machine learning, computer vision, and LLM-powered applications—and turn the lessons into short, practical explainers through The VK Verse.</p>
+        <h1>I build AI projects.<br><em>Then I explain what I learn.</em></h1>
+        <p class="lead">I'm Vinay, a Computer Engineering (Data Science) student. I work on machine learning, computer vision and LLM applications, then turn the concepts and lessons into short explainers for The VK Verse.</p>
         <div class="actions"><a class="btn primary" href="#projects">See what I’ve built ↗</a><a class="btn" href="resume.html">Get my resume ↗</a><a class="btn" href="https://www.linkedin.com/in/aennamvinaykumar" target="_blank" rel="noreferrer">LinkedIn ↗</a><a class="btn" href="https://github.com/aennamvinaykumar" target="_blank" rel="noreferrer">GitHub ↗</a></div>
       </div>
       <figure class="profile-card"><img src="assets/profile.webp" alt="Portrait of Aennam Vinay Kumar wearing a dark suit" width="480" height="577" fetchpriority="high" decoding="async"><figcaption class="profile-caption"><strong>Aennam Vinay Kumar</strong><span>AI/ML Engineering · Data Science</span></figcaption></figure>
     </div>
 
     <section id="about"><div class="wrap">
-      <div class="section-top"><div><div class="eyebrow2">01 / About</div><h2 class="section-title">I learn by building.<br>I share by creating.</h2></div><p class="section-intro">The work, the experiments, and the ideas I keep coming back to.</p></div>
+      <div class="section-top"><div><div class="eyebrow2">01 / About</div><h2 class="section-title">What I work on.<br>And why I share it.</h2></div><p class="section-intro">A mix of engineering, student leadership and explaining technology.</p></div>
       <div class="about-grid">
         <div class="panel"><p>I’m a Computer Engineering (Data Science) student with a simple approach: learn a concept, build something with it, and understand where it falls short. My projects cover machine learning, computer vision, data workflows, and LLM-based applications.</p><p>Outside my projects, I chair the IEEE Student Branch at Vaagdevi Engineering College and create short-form tech content through The VK Verse. I enjoy making difficult ideas easier to approach without watering them down.</p><p>Right now, I’m focused on strengthening my fundamentals and building AI applications that solve clear problems.</p></div>
         <div class="panel"><div class="facts"><div class="fact"><strong>2027</strong><span>Expected B.Tech graduation</span></div><div class="fact"><strong>100+</strong><span>Learners reached through technical education and The VK Verse</span></div><div class="fact"><strong>IEEE</strong><span>Student branch leadership</span></div><div class="fact"><strong>AI × Content</strong><span>Building and explaining technology</span></div></div></div>
@@ -112,7 +110,7 @@
     </div></section>
 
     <section id="projects"><div class="wrap">
-      <div class="section-top"><div><div class="eyebrow2">02 / Selected work</div><h2 class="section-title">Projects with a purpose.</h2></div><p class="section-intro">A few things I’ve worked on. Each repository shows the implementation, decisions, and limitations.</p></div>
+      <div class="section-top"><div><div class="eyebrow2">02 / Selected work</div><h2 class="section-title">A few things I've built.</h2></div><p class="section-intro">These projects show what I built, which tools I used, and where each project has limits.</p></div>
       <div class="cards">
         <article class="card"><div class="card-head"><div class="icon">◈</div><span class="tag">AI application / Capstone</span></div><h3>Tata Play Retention & Support Copilot</h3><p>A capstone project using synthetic subscriber data. I built data checks, churn and segment analyses, ticket classification, and a retrieval-based policy assistant. The data is synthetic, so the results are for learning—not evidence of real customer impact.</p><div class="stack">PYTHON · PANDAS · SQL · SQLITE · SCIKIT-LEARN · CHROMADB · LLM</div><a class="card-link" href="https://github.com/aennamvinaykumar/tataplay-retention-support-copilot" target="_blank" rel="noreferrer">View repository ↗</a></article>
         <article class="card"><div class="card-head"><div class="icon">⌁</div><span class="tag">Hackathon project</span></div><h3>SecureApplyAI</h3><p>A hackathon prototype that checks job URLs and website signals, then combines heuristic risk indicators with resume-to-role text matching. It’s a prototype, not a validated scam detector.</p><div class="stack">PYTHON · STREAMLIT · WEB ANALYSIS · RESUME MATCHING</div><a class="card-link" href="https://github.com/aennamvinaykumar/vec26dshackathon" target="_blank" rel="noreferrer">View repository ↗</a></article>
@@ -130,7 +128,7 @@
     </div></section>
 
     <section id="experience"><div class="wrap">
-      <div class="section-top"><div><div class="eyebrow2">04 / Experience & leadership</div><h2 class="section-title">Building beyond the screen.</h2></div><p class="section-intro">Engineering experience, student leadership, community participation, and technology outreach.</p></div>
+      <div class="section-top"><div><div class="eyebrow2">04 / Experience & leadership</div><h2 class="section-title">Where I've contributed.</h2></div><p class="section-intro">My engineering role, IEEE responsibilities and community work.</p></div>
       <div class="timeline">
         <div class="role"><time>MAR 2026 — PRESENT</time><div><h3>Main Executive Committee Chair · IEEE Student Branch</h3><p>I help lead branch activities and student initiatives for a community of 100+ members.</p></div></div>
         <div class="role"><time>FEB 2026 — APR 2026</time><div><h3>Machine Learning Engineer · SAK Informatics</h3><p>Held a Machine Learning Engineer role at SAK Informatics.</p></div></div>
@@ -142,7 +140,7 @@
     </div></section>
 
     <section id="skills"><div class="wrap">
-      <div class="section-top"><div><div class="eyebrow2">05 / Toolkit</div><h2 class="section-title">Tools I work with.</h2></div><p class="section-intro">The tools I use in projects and the areas I’m continuing to learn.</p></div>
+      <div class="section-top"><div><div class="eyebrow2">05 / Toolkit</div><h2 class="section-title">My current toolkit.</h2></div><p class="section-intro">The tools I use in projects and the areas I’m continuing to learn.</p></div>
       <div class="skills">
         <div class="skill"><b>Programming & data</b><span>Python, SQL, Pandas, NumPy, Matplotlib</span></div>
         <div class="skill"><b>Machine learning</b><span>Scikit-learn, classification, clustering, XGBoost</span></div>
@@ -154,7 +152,7 @@
     </div></section>
 
     <section id="education"><div class="wrap">
-      <div class="section-top"><div><div class="eyebrow2">06 / Education</div><h2 class="section-title">A foundation in engineering.<br>A habit of learning by doing.</h2></div></div>
+      <div class="section-top"><div><div class="eyebrow2">06 / Education</div><h2 class="section-title">What I've studied.</h2></div></div>
       <div class="education">
         <article class="edu"><div class="mono">2023 — 2027</div><h3>Bachelor of Technology · Computer Engineering (Data Science)</h3><p>Vaagdevi Engineering College</p></article>
         <article class="edu"><div class="mono">JUL — NOV 2026</div><h3>Certificate Program · Artificial Intelligence & Machine Learning</h3><p>Indian Institute of Technology, Patna</p></article>
@@ -162,7 +160,7 @@
       <div class="panel" style="margin-top:15px"><b>Certifications listed on LinkedIn</b><p style="margin:8px 0 0">Introduction to Responsible AI · Introduction to AI · Introduction to Large Language Models · Computer Vision and Image Processing with AI/ML · App Building with AppSheet</p></div>
     </div></section>
 
-    <section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow2">07 / Contact</div><h2>Got an interesting problem?<br>Let’s build something.</h2><p>Open to engineering opportunities, meaningful collaborations, and conversations about AI, machine learning, and technical education.</p></div><div class="actions"><a class="btn primary" href="mailto:aennamvinaykumar@gmail.com">Email me ↗</a><a class="btn" href="https://www.linkedin.com/in/aennamvinaykumar" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div></div></section>
+    <section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow2">07 / Contact</div><h2>Have a project or idea?<br>Let's talk.</h2><p>Open to engineering opportunities, meaningful collaborations, and conversations about AI, machine learning, and technical education.</p></div><div class="actions"><a class="btn primary" href="mailto:aennamvinaykumar@gmail.com">Email me ↗</a><a class="btn" href="https://www.linkedin.com/in/aennamvinaykumar" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div></div></section>
   </main>
   <footer class="wrap"><span>© <span id="year"></span> Aennam Vinay Kumar</span><span>Built, tested, learned—and still improving.</span></footer>
   <script>
