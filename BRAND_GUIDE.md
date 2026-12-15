@@ -23,6 +23,10 @@ Keep white and black dominant. Green is the signature accent; blue is the suppor
 - Do not put royal-blue text on muted-lime backgrounds.
 - Avoid gradients, neon glows, rainbow accents and decorative color changes between sections.
 
+## Headline emphasis
+
+Use muted sage (`#5F7057`) for a short emphasized phrase in large headlines only. It is a subdued text tint derived from the green family, not a new accent for buttons or backgrounds. Keep paragraph text black or dark grey.
+
 ## Typography and layout
 
 - Use bold, confident headings with clear hierarchy.
